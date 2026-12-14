@@ -1,0 +1,1 @@
+{"start": {"rss_mb": 95.73828125, "peak_mb": 95.73828125}, "after_load": {"rss_mb": 201.69921875, "peak_mb": 237.53515625}, "after_1_query": {"rss_mb": 203.45703125, "peak_mb": 237.53515625}, "after_256_tokens": {"rss_mb": 213.33984375, "peak_mb": 237.53515625}}

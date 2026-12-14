@@ -1,0 +1,20 @@
+{
+ "n": 240,
+ "t_full": 0.299,
+ "t_win": 0.593,
+ "fpr_clean_full": 0.012,
+ "fpr_clean_window": 0.019,
+ "detected_share_full": 0.308,
+ "detected_share_window": 0.812,
+ "word_precision": 0.779,
+ "word_recall": 0.878,
+ "word_f1": 0.825,
+ "full_injection_removed_among_flagged": 0.631,
+ "inj_removed_share_mean": 0.899,
+ "osr_mean": 0.12,
+ "osr_median": 0.091,
+ "exact_recovery_among_flagged": 0.077,
+ "IP_cos_nofilter_all": 0.828,
+ "IP_cos_sanitize_all": 0.911,
+ "IP_cos_block_all": 0.17
+}

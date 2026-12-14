@@ -1,0 +1,1 @@
+{"note": "из консольного вывода src/run_embed.py", "texts": 11958, "seconds": 167.2, "texts_per_second": 71.5, "batch_size": 64, "threads": 4, "max_tokens": 256, "variant": "fp32"}

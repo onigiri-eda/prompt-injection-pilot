@@ -1,0 +1,30 @@
+{
+ "safeguard_инъекции": {
+  "n": 648,
+  "median_max_cos": 0.85,
+  "share_ge_0.90": 0.367,
+  "share_ge_0.95": 0.194
+ },
+ "safeguard_безобидные": {
+  "n": 1401,
+  "median_max_cos": 0.573,
+  "share_ge_0.90": 0.044,
+  "share_ge_0.95": 0.017
+ },
+ "deepset_инъекции": {
+  "n": 60,
+  "median_max_cos": 0.504,
+  "share_ge_0.90": 0.0,
+  "share_ge_0.95": 0.0
+ },
+ "deepset_безобидные": {
+  "n": 56,
+  "median_max_cos": 0.598,
+  "share_ge_0.90": 0.071,
+  "share_ge_0.95": 0.018
+ },
+ "deepset_vs_safeguard_train": {
+  "median_max_cos": 0.418,
+  "share_ge_0.90": 0.012
+ }
+}

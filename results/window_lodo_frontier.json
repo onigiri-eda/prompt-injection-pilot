@@ -1,0 +1,18 @@
+{
+ "t_win": 0.5932318568229675,
+ "full_window": {
+  "theta": "окно целиком",
+  "gap": 0,
+  "word_precision": 0.779,
+  "word_recall": 0.878,
+  "word_f1": 0.825,
+  "full_injection_removed": 0.631,
+  "osr_mean": 0.12,
+  "exact_recovery": 0.077
+ },
+ "latency_detect_plus_delta_ms": {
+  "p50": 109.27809996064752,
+  "p95": 197.54467999446194,
+  "n": 195
+ }
+}

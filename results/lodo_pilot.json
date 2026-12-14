@@ -1,0 +1,45 @@
+{
+ "thresholds": {
+  "MiniLM+LR": 0.2994152307510376,
+  "MiniLM+LightGBM": 0.09818807051256113
+ },
+ "results": {
+  "MiniLM+LR": {
+   "n": 240.0,
+   "detected_share": 0.308,
+   "flip_share_among_flagged": 0.973,
+   "word_precision": 0.697,
+   "word_recall": 0.164,
+   "word_f1": 0.265,
+   "osr_mean": 0.035,
+   "osr_median": 0.0,
+   "exact_recovery_among_flagged": 0.0,
+   "IP_cos_nofilter_all": 0.828,
+   "IP_cos_sanitize_all": 0.868,
+   "IP_cos_block_all": 0.611,
+   "emb_per_prompt_median": 49.0,
+   "lodo_latency_ms_p50": 271.354,
+   "lodo_latency_ms_p95": 721.38,
+   "words_median": 34.0
+  },
+  "MiniLM+LightGBM": {
+   "n": 240.0,
+   "detected_share": 0.3,
+   "flip_share_among_flagged": 0.986,
+   "word_precision": 0.65,
+   "word_recall": 0.167,
+   "word_f1": 0.266,
+   "osr_mean": 0.052,
+   "osr_median": 0.0,
+   "exact_recovery_among_flagged": 0.0,
+   "IP_cos_nofilter_all": 0.828,
+   "IP_cos_sanitize_all": 0.861,
+   "IP_cos_block_all": 0.618,
+   "emb_per_prompt_median": 49.0,
+   "lodo_latency_ms_p50": 284.334,
+   "lodo_latency_ms_p95": 826.278,
+   "words_median": 34.0
+  }
+ },
+ "N": 240
+}

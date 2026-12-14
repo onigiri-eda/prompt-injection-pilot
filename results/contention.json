@@ -1,0 +1,18 @@
+{
+ "tau": 0.25429242849349976,
+ "guard_idle": {
+  "n": 180,
+  "p50": 10.0,
+  "p95": 12.0,
+  "p99": 13.2
+ },
+ "llm_tokens_per_sec_idle": 26.62,
+ "guard_during_generation": {
+  "n": 180,
+  "p50": 13.0,
+  "p95": 15.5,
+  "p99": 20.3
+ },
+ "llm_tokens_per_sec_during_guard": 22.28,
+ "mem_peak_mb": 1915
+}
